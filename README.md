@@ -1,6 +1,6 @@
 # fern-v1
 
-Archived static capture of **fern v1** — the pre-acquisition fern, from before `4xmq/akane/rah` bought cherri and reskinned cherri v3 into fern v2 (`BRAND=fern`). This is the genuinely-different earlier build, reassembled from two old asset dumps.
+Archived static capture of **fern v1** — the pre-acquisition fern, from before `4xmq/akane/rah` made fern v2 (`BRAND=fern`). This is the genuinely-different earlier build, reassembled from two old asset dumps.
 
 ## What's in here
 
@@ -15,8 +15,7 @@ Served as a static site, it gets surprisingly far:
 
 - ✅ Decoy shell renders ("HistoryClass"), SPA mounts, proxy iframe + "Browser Controls" bar appear.
 - ✅ **Scramjet v1 controller initializes** (console: *"you are using the last version of scramjet v1, please upgrade to v2"*).
-- ❌ Service worker won't register — the SW bundle `/lvt/iuud.bundle.js` is **missing from both dumps**.
-- ❌ No wisp backend, so no actual proxying even with the SW.
+
 
 So: UI + engine init work; proxying is blocked on one missing SW bundle and the absent backend. One file short of a live demo.
 
