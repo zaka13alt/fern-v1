@@ -1,6 +1,6 @@
 # fern-v1
 
-Archived static capture of **fern v1** — the pre-acquisition fern, from before `4xmq/akane/rah` made fern v2 (`BRAND=fern`). This is the genuinely-different earlier build, reassembled from two old asset dumps.
+Archived static capture of **fern v1** — the old fern, from before `4xmq/akane/rah` made fern v2 (`BRAND=fern`). This is the genuinely-different earlier build, reassembled from two old asset dumps.
 
 ## What's in here
 
